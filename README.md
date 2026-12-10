@@ -52,3 +52,40 @@ I'm a **B.Sc & BS graduate from IIT Madras (2028)**, driven by:
 - 📚 **Continuous Learning** - Staying updated with the latest in AI and ML research
 
 ---
+
+---
+
+## 🎓 Education
+
+**B.Tech in Computer Science & Engineering**  
+NIT Srinagar | 2022
+
+---
+
+## 🌟 Core Competencies
+
+- **Machine Learning** - Supervised, Unsupervised, Reinforcement Learning
+- **Deep Learning** - Neural Networks, CNN, RNN, LSTM, Transformers
+- **Natural Language Processing** - LLMs, Text Classification, Sentiment Analysis
+- **Retrieval-Augmented Generation (RAG)** - Vector Databases, Embeddings, Vector Search Systems
+- **Data Analysis & Visualization** - Data Wrangling, Exploratory Analysis, Visualization
+- **Statistical Analysis** - Hypothesis Testing, A/B Testing, Statistical Inference
+
+---
+
+## 📬 Let's Connect!
+
+I'd love to hear from you! Feel free to reach out:
+
+- 📧 Email: [Your Email](mailto:ishwarkumar99059@gmail.com)
+- 📱 Mobile: 7250681001
+- 💼 LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/ishwar-kumar-85909226a/)
+- 🐙 GitHub: [Your GitHub](https://github.com/ishwarkumarmle)
+
+---
+
+<p align="center">
+  <b>Thanks for visiting! Feel free to star ⭐ and fork 🍴 my projects!</b>
+  <br>
+  Always eager to collaborate on exciting AI/ML projects 🚀
+</p>
