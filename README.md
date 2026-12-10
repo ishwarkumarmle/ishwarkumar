@@ -57,8 +57,8 @@ I'm a **B.Sc & BS graduate from IIT Madras (2028)**, driven by:
 
 ## 🎓 Education
 
-**B.Tech in Computer Science & Engineering**  
-NIT Srinagar | 2022
+**Bsc & BS in Data Science & Programming**  
+IIT Madras | 2028
 
 ---
 
@@ -77,10 +77,10 @@ NIT Srinagar | 2022
 
 I'd love to hear from you! Feel free to reach out:
 
-- 📧 Email: [Your Email](mailto:ishwarkumar99059@gmail.com)
+- 📧 Email: [ishwarkumar99059@gmail.com](mailto:ishwarkumar99059@gmail.com)
 - 📱 Mobile: 7250681001
-- 💼 LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/ishwar-kumar-85909226a/)
-- 🐙 GitHub: [Your GitHub](https://github.com/ishwarkumarmle)
+- 💼 LinkedIn: [Ishwar Kumar](https://www.linkedin.com/in/ishwar-kumar-85909226a/)
+- 🐙 GitHub: [@Ishwar Kumar](https://github.com/ishwarkumarmle)
 
 ---
 
